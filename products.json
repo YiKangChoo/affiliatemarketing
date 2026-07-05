@@ -1,0 +1,286 @@
+{
+  "_readme": "One entry per product link. 'slug' is what you use in /go.html?p=slug on every post/video. Swap 'targetUrl' any time a link goes dead or you want to change merchant — nothing else needs to change.",
+
+  "wfh-monitor-arm": {
+    "name": "Dual monitor arm (gas-spring)",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "wfh-tech"
+  },
+  "wfh-dock": {
+    "name": "USB-C docking station, 10-in-1",
+    "network": "awin",
+    "merchant": "Currys (via Awin)",
+    "targetUrl": "https://www.awin1.com/cread.php?REPLACE-WITH-YOUR-AWIN-LINK",
+    "category": "wfh-tech"
+  },
+  "wfh-webcam": {
+    "name": "1080p webcam with privacy shutter",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "wfh-tech"
+  },
+  "wfh-chair-cushion": {
+    "name": "Ergonomic seat cushion",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "wfh-tech"
+  },
+  "wfh-desk-lamp": {
+    "name": "Adjustable colour-temp desk lamp",
+    "network": "awin",
+    "merchant": "Argos (via Awin)",
+    "targetUrl": "https://www.awin1.com/cread.php?REPLACE-WITH-YOUR-AWIN-LINK",
+    "category": "wfh-tech"
+  },
+
+  "health-weighted-blanket": {
+    "name": "Weighted blanket, 7-10% body weight",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "health"
+  },
+  "health-massage-gun": {
+    "name": "Percussion massage gun, budget tier",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "health"
+  },
+  "health-eye-mask": {
+    "name": "Contoured blackout eye mask",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "health"
+  },
+  "health-magnesium": {
+    "name": "Magnesium glycinate, 400mg",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "health"
+  },
+  "health-sunrise-alarm": {
+    "name": "Sunrise-simulation alarm clock",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "health"
+  },
+  "health-cooling-pillow": {
+    "name": "Cooling gel-infused memory foam pillow",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "health"
+  },
+
+  "clean-handheld-vacuum": {
+    "name": "Cordless handheld vacuum",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "cleaning-tech"
+  },
+  "clean-steam-mop": {
+    "name": "Steam mop for hard floors",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "cleaning-tech"
+  },
+  "clean-spin-scrubber": {
+    "name": "Electric spin scrubber",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "cleaning-tech"
+  },
+  "clean-robot-vacuum": {
+    "name": "Entry-level robot vacuum with scheduling",
+    "network": "awin",
+    "merchant": "Currys (via Awin)",
+    "targetUrl": "https://www.awin1.com/cread.php?REPLACE-WITH-YOUR-AWIN-LINK",
+    "category": "cleaning-tech"
+  },
+  "clean-microfibre-cloths": {
+    "name": "Reusable microfibre cloths, bulk pack",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "cleaning-tech"
+  },
+
+  "snack-kitkat-japan": {
+    "name": "Japanese Kit Kat variety box",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "snacks"
+  },
+  "snack-honey-butter-chips": {
+    "name": "Korean honey butter chips",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "snacks"
+  },
+  "snack-tamarind-candy": {
+    "name": "Mexican tamarind and chilli candy",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "snacks"
+  },
+  "snack-polvoron": {
+    "name": "Filipino polvoron sweets",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "snacks"
+  },
+
+  "pantry-sea-salt": {
+    "name": "Flaky sea salt",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "pantry"
+  },
+  "pantry-olive-oil": {
+    "name": "Cold-pressed extra virgin olive oil",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "pantry"
+  },
+  "pantry-pepper-grinder": {
+    "name": "Whole peppercorns + grinder",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "pantry"
+  },
+  "pantry-stock-concentrate": {
+    "name": "Stock concentrate, chicken or vegetable",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "pantry"
+  },
+
+  "health-laptop-riser": {
+    "name": "Laptop riser with external keyboard",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "health"
+  },
+  "health-blue-light-glasses": {
+    "name": "Blue-light filtering glasses, clear lens",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "health"
+  },
+  "health-resistance-bands": {
+    "name": "Under-desk resistance bands set",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "health"
+  },
+
+  "wfh-anc-headphones": {
+    "name": "Over-ear ANC headphones, mid-range",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "wfh-tech"
+  },
+  "wfh-sound-machine": {
+    "name": "White noise / focus sound machine",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "wfh-tech"
+  },
+  "wfh-acoustic-panels": {
+    "name": "Desktop acoustic panels, self-adhesive",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "wfh-tech"
+  },
+
+  "clean-bottle-brush": {
+    "name": "Extendable bottle and glassware brush",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "cleaning-tech"
+  },
+  "clean-stovetop-mats": {
+    "name": "Silicone stovetop protector mats",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "cleaning-tech"
+  },
+  "clean-descaling-tablets": {
+    "name": "Descaling tablets, kettles and coffee machines",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "cleaning-tech"
+  },
+
+  "snack-german-gummy-bears": {
+    "name": "German gummy bears, original recipe",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "snacks"
+  },
+  "snack-amaretti-biscuits": {
+    "name": "Italian amaretti biscuits, imported tin",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "snacks"
+  },
+  "snack-salted-caramels": {
+    "name": "French salted butter caramels",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "snacks"
+  },
+
+  "pantry-cumin-seeds": {
+    "name": "Whole cumin seeds",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "pantry"
+  },
+  "pantry-smoked-paprika": {
+    "name": "Smoked paprika, Spanish",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "pantry"
+  },
+  "pantry-curry-powder": {
+    "name": "Curry powder blend, small-batch",
+    "network": "amazon",
+    "merchant": "Amazon UK",
+    "targetUrl": "https://www.amazon.co.uk/REPLACE-WITH-YOUR-AFFILIATE-LINK",
+    "category": "pantry"
+  }
+}

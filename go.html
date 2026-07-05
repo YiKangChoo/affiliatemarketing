@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Taking you there — Curated4You</title>
+<link rel="stylesheet" href="/assets/styles.css" />
+<style>
+  .redirect-screen {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .redirect-screen p { color: var(--paper); max-width: 40ch; }
+  .redirect-screen .fallback { margin-top: 18px; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<div class="redirect-screen">
+  <div class="stamp" style="margin-bottom: 26px;">
+    <span class="stamp-ring"></span>
+    <span><strong>C4Y</strong>curated</span>
+  </div>
+  <p id="msg">Sending you to this pick now…</p>
+  <p class="fallback" id="fallback" style="display:none;">
+    Not moving? <a id="manual-link" href="/">Tap here</a>.
+  </p>
+  <p class="fallback" style="opacity:0.6;">
+    Curated4You may earn a commission from qualifying purchases made through this link, at no extra cost to you.
+  </p>
+</div>
+
+<script>
+  (function () {
+    var params = new URLSearchParams(window.location.search);
+    var slug = params.get('p');
+    var msg = document.getElementById('msg');
+    var fallback = document.getElementById('fallback');
+
+    if (!slug) {
+      msg.textContent = 'No product reference found — heading back home.';
+      window.location.replace('/');
+      return;
+    }
+
+    fetch('/data/products.json')
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+        var product = data[slug];
+        if (!product || !product.targetUrl || product.targetUrl.indexOf('REPLACE-WITH') !== -1) {
+          msg.textContent = 'This link isn\u2019t set up yet — heading back home.';
+          window.location.replace('/');
+          return;
+        }
+
+        // Fire a tracking event if Google Analytics (gtag) is present.
+        if (typeof gtag === 'function') {
+          gtag('event', 'affiliate_click', {
+            product_slug: slug,
+            product_name: product.name,
+            merchant: product.merchant,
+            network: product.network
+          });
+        }
+
+        document.getElementById('manual-link').href = product.targetUrl;
+        fallback.style.display = 'block';
+        window.location.replace(product.targetUrl);
+      })
+      .catch(function () {
+        msg.textContent = 'Something went wrong — heading back home.';
+        window.location.replace('/');
+      });
+  })();
+</script>
+
+</body>
+</html>
